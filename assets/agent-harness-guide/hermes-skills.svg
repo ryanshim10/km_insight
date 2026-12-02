@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1540" viewBox="0 0 720 1540" role="img" aria-labelledby="diagram-title diagram-desc" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+  <title id="diagram-title">Hermes의 스킬과 기억 재사용 순환</title>
+  <desc id="diagram-desc">새 작업에서 관련 스킬을 불러오고 도구로 수행한 뒤 재사용할 경험을 선별합니다. 절차는 스킬, 사용자와 환경 정보는 기억에 저장하여 다음 작업에 다시 사용합니다. 경험 검토는 권장 운영 절차이며 자동 품질 보장을 뜻하지 않습니다. 이 방식은 모델 가중치 재학습과 다릅니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#1857bd" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="1540" rx="0" fill="#ffffff" />
+  <text x="40" y="56" font-size="28" font-weight="600" fill="#1857bd" text-anchor="start">Hermes</text>
+  <text x="40" y="116" font-size="42" font-weight="700" fill="#142033" text-anchor="start">경험이 다음 작업의</text>
+  <text x="40" y="171" font-size="42" font-weight="700" fill="#142033" text-anchor="start">설명서가 됩니다</text>
+  <text x="40" y="217" font-size="28" font-weight="400" fill="#142033" text-anchor="start">유용한 절차와 기억을 저장하고 재사용</text>
+  <path d="M 650 1166 H 685 V 302 H 661" fill="none" stroke="#1857bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="8 7" />
+  <rect x="72" y="250" width="576" height="112" rx="22" fill="#eaf2ff" stroke="#c5d7f4" stroke-width="2" />
+  <text x="360" y="297" font-size="34" font-weight="700" fill="#142033" text-anchor="middle">새 작업 + 관련 스킬</text>
+  <text x="360" y="340" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">필요한 지침을 불러오기</text>
+  <path d="M 360 364 V 402" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <rect x="72" y="416" width="576" height="140" rx="22" fill="#1857bd" />
+  <text x="360" y="473" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">도구로 작업 수행</text>
+  <text x="360" y="522" font-size="28" font-weight="400" fill="#ffffff" text-anchor="middle">결과를 확인하고 필요한 경우 수정</text>
+  <path d="M 360 558 V 598" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <rect x="100" y="612" width="520" height="140" rx="22" fill="#ffffff" stroke="#1857bd" stroke-width="2" />
+  <text x="360" y="669" font-size="34" font-weight="700" fill="#142033" text-anchor="middle">재사용할 경험을 선별</text>
+  <text x="360" y="715" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">유용성·정확성·적용 범위 검토</text>
+  <path d="M 360 754 V 786 H 207 V 824" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <path d="M 360 786 H 513 V 824" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <rect x="72" y="838" width="270" height="178" rx="20" fill="#eaf2ff" stroke="#c5d7f4" stroke-width="2" />
+  <text x="207" y="888" font-size="34" font-weight="700" fill="#1857bd" text-anchor="middle">스킬</text>
+  <text x="207" y="938" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">반복 작업의 절차</text>
+  <text x="207" y="980" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">어떻게 할 것인가</text>
+  <rect x="378" y="838" width="270" height="178" rx="20" fill="#eaf2ff" stroke="#c5d7f4" stroke-width="2" />
+  <text x="513" y="888" font-size="34" font-weight="700" fill="#1857bd" text-anchor="middle">기억</text>
+  <text x="513" y="938" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">사용자·환경 정보</text>
+  <text x="513" y="980" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">알아둘 사실</text>
+  <path d="M 207 1018 V 1056 H 360 V 1094" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <path d="M 513 1018 V 1056 H 360" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="72" y="1108" width="576" height="116" rx="22" fill="#1857bd" />
+  <text x="360" y="1177" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">다음 작업에서 다시 사용</text>
+  <rect x="72" y="1270" width="576" height="130" rx="22" fill="#eaf2ff" />
+  <text x="360" y="1318" font-size="30" font-weight="700" fill="#1857bd" text-anchor="middle">문서·기억의 축적</text>
+  <text x="360" y="1364" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">모델 가중치 재학습과 다릅니다</text>
+  <text x="360" y="1457" font-size="25" font-weight="400" fill="#142033" text-anchor="middle">검토는 권장 절차이며 품질 보장은 아닙니다.</text>
+  <text x="360" y="1509" font-size="23" font-weight="400" fill="#52627b" text-anchor="middle">KM Insight · 개념 설명을 위해 새로 구성한 도표</text>
+</svg>

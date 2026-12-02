@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1370" viewBox="0 0 720 1370" role="img" aria-labelledby="title desc">
+  <title id="title">에이전트 하네스의 반복 실행 구조</title>
+  <desc id="desc">사용자의 요청을 받은 하네스가 문맥을 준비해 모델에 전달한다. 모델은 답변하거나 도구 호출을 선택한다. 도구 호출은 정책과 권한을 확인한 뒤 실행되며 결과와 오류가 다시 문맥에 추가된다. 허용되지 않는 호출은 중단하거나 확인을 요청한다. 개념을 설명하기 위해 새로 구성한 도표이다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#1857bd"/></marker>
+    <marker id="arrow-muted" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#65758d"/></marker>
+  </defs>
+  <rect width="720" height="1370" fill="#ffffff"/>
+  <g font-family="Arial, 'Noto Sans KR', sans-serif" fill="#142033">
+    <text x="40" y="60" font-size="34" font-weight="700">에이전트는 이렇게 움직입니다</text>
+    <text x="40" y="105" font-size="28" fill="#52627a">판단 → 실행 → 결과 확인</text>
+
+    <rect x="180" y="150" width="360" height="82" rx="20" fill="#142033"/>
+    <text x="360" y="201" text-anchor="middle" font-size="32" font-weight="700" fill="#ffffff">사용자의 요청</text>
+
+    <rect x="32" y="270" width="656" height="910" rx="26" fill="#f8fbff" stroke="#b8ccec" stroke-width="2"/>
+    <text x="60" y="316" font-size="32" font-weight="700" fill="#1857bd">하네스</text>
+    <text x="426" y="316" font-size="28" fill="#52627a">실행 관리 코드</text>
+
+    <g fill="none" stroke="#1857bd" stroke-width="4" marker-end="url(#arrow)">
+      <path d="M360 232 V359"/>
+      <path d="M360 460 V519"/>
+      <path d="M360 620 V655 H185 V719"/>
+      <path d="M360 620 V655 H495 V719"/>
+      <path d="M495 836 V909"/>
+      <path d="M495 1000 V1069"/>
+      <path d="M630 1115 H664 V410 H581"/>
+    </g>
+    <path d="M360 778 H330 V975 H301" fill="none" stroke="#65758d" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrow-muted)"/>
+
+    <rect x="140" y="360" width="440" height="100" rx="20" fill="#eaf2ff" stroke="#1857bd" stroke-width="2"/>
+    <text x="360" y="400" text-anchor="middle" font-size="31" font-weight="700">문맥 준비</text>
+    <text x="360" y="438" text-anchor="middle" font-size="28">대화 · 규칙 · 도구 설명</text>
+
+    <rect x="140" y="520" width="440" height="100" rx="20" fill="#1857bd"/>
+    <text x="360" y="559" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">LLM · 모델</text>
+    <text x="360" y="598" text-anchor="middle" font-size="30" font-weight="700" fill="#ffffff">답변 또는 도구 호출 선택</text>
+    <rect x="138" y="674" width="94" height="35" rx="8" fill="#f8fbff"/>
+    <text x="185" y="701" text-anchor="middle" font-size="28" fill="#52627a">완료</text>
+    <rect x="423" y="674" width="144" height="35" rx="8" fill="#f8fbff"/>
+    <text x="495" y="701" text-anchor="middle" font-size="28" fill="#52627a">도구 필요</text>
+
+    <rect x="70" y="720" width="230" height="100" rx="20" fill="#ffffff" stroke="#1857bd" stroke-width="2"/>
+    <text x="185" y="781" text-anchor="middle" font-size="32" font-weight="700">최종 답변</text>
+
+    <rect x="360" y="720" width="270" height="116" rx="20" fill="#eaf2ff" stroke="#1857bd" stroke-width="2"/>
+    <text x="495" y="767" text-anchor="middle" font-size="31" font-weight="700">정책 확인</text>
+    <text x="495" y="808" text-anchor="middle" font-size="28">권한 · 승인 조건</text>
+    <text x="536" y="884" font-size="28" fill="#52627a">허용</text>
+
+    <rect x="70" y="910" width="230" height="130" rx="20" fill="#ffffff" stroke="#9aabc3" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="185" y="962" text-anchor="middle" font-size="29" font-weight="700">허용 안 됨</text>
+    <text x="185" y="1005" text-anchor="middle" font-size="28">중단 또는 확인</text>
+
+    <rect x="360" y="910" width="270" height="90" rx="20" fill="#ffffff" stroke="#1857bd" stroke-width="2"/>
+    <text x="495" y="965" text-anchor="middle" font-size="32" font-weight="700">도구 실행</text>
+
+    <rect x="360" y="1070" width="270" height="90" rx="20" fill="#eaf2ff" stroke="#1857bd" stroke-width="2"/>
+    <text x="495" y="1125" text-anchor="middle" font-size="29" font-weight="700">결과 · 오류 반환</text>
+
+    <text x="40" y="1234" font-size="28">도구 결과는 다시 문맥에 들어가</text>
+    <text x="40" y="1275" font-size="28">다음 판단의 근거가 됩니다.</text>
+    <line x1="40" y1="1306" x2="680" y2="1306" stroke="#dbe5f3" stroke-width="2"/>
+    <text x="40" y="1343" font-size="21" fill="#52627a">KM Insight · 개념 설명을 위해 새로 구성한 도표</text>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1600" viewBox="0 0 720 1600" role="img" aria-labelledby="diagram-title diagram-desc" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+  <title id="diagram-title">OpenCode의 공유 서버와 실행 구조</title>
+  <desc id="diagram-desc">터미널과 웹 클라이언트가 하나의 공유 서버에 연결됩니다. 서버는 상태 저장, 모델 호출, 도구 실행을 관리하며 필요에 따라 별도 문맥과 권한을 가진 하위 에이전트에 작업을 맡겨 결과 요약을 받습니다. Plan과 Build는 서로 다른 권한과 역할을 적용합니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#1857bd" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="1600" rx="0" fill="#ffffff" />
+  <text x="40" y="56" font-size="28" font-weight="600" fill="#1857bd" text-anchor="start">OpenCode</text>
+  <text x="40" y="116" font-size="42" font-weight="700" fill="#142033" text-anchor="start">여러 화면이,</text>
+  <text x="40" y="171" font-size="42" font-weight="700" fill="#142033" text-anchor="start">하나의 서버에 연결됩니다</text>
+  <text x="40" y="217" font-size="28" font-weight="400" fill="#142033" text-anchor="start">작업 상태와 실행은 서버가 관리합니다.</text>
+  <rect x="58" y="260" width="266" height="112" rx="20" fill="#eaf2ff" stroke="#c5d7f4" stroke-width="2" />
+  <text x="191" y="307" font-size="32" font-weight="700" fill="#142033" text-anchor="middle">터미널 화면</text>
+  <text x="191" y="349" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">요청·진행 확인</text>
+  <rect x="396" y="260" width="266" height="112" rx="20" fill="#eaf2ff" stroke="#c5d7f4" stroke-width="2" />
+  <text x="529" y="307" font-size="32" font-weight="700" fill="#142033" text-anchor="middle">웹 화면</text>
+  <text x="529" y="349" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">요청·진행 확인</text>
+  <path d="M 191 374 V 405 H 360 V 440" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <path d="M 529 374 V 405 H 360" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="72" y="454" width="576" height="280" rx="26" fill="#1857bd" />
+  <text x="360" y="515" font-size="38" font-weight="700" fill="#ffffff" text-anchor="middle">공유 서버</text>
+  <rect x="104" y="546" width="238" height="74" rx="16" fill="#ffffff" />
+  <text x="223" y="594" font-size="30" font-weight="600" fill="#142033" text-anchor="middle">세션·권한</text>
+  <rect x="378" y="546" width="238" height="74" rx="16" fill="#ffffff" />
+  <text x="497" y="594" font-size="30" font-weight="600" fill="#142033" text-anchor="middle">실행 흐름</text>
+  <text x="360" y="667" font-size="28" font-weight="400" fill="#ffffff" text-anchor="middle">서버가 계속 실행되는 동안</text>
+  <text x="360" y="709" font-size="28" font-weight="400" fill="#ffffff" text-anchor="middle">클라이언트는 같은 상태를 사용</text>
+  <path d="M 360 736 V 778 H 137 V 816" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <path d="M 360 778 V 816" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <path d="M 360 778 H 583 V 816" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <rect x="40" y="830" width="194" height="110" rx="18" fill="#eaf2ff" stroke="#c5d7f4" stroke-width="2" />
+  <text x="137" y="877" font-size="30" font-weight="600" fill="#142033" text-anchor="middle">대화·상태</text>
+  <text x="137" y="918" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">저장</text>
+  <rect x="264" y="830" width="194" height="110" rx="18" fill="#eaf2ff" stroke="#c5d7f4" stroke-width="2" />
+  <text x="361" y="877" font-size="30" font-weight="600" fill="#142033" text-anchor="middle">모델</text>
+  <text x="361" y="918" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">호출</text>
+  <rect x="488" y="830" width="194" height="110" rx="18" fill="#eaf2ff" stroke="#c5d7f4" stroke-width="2" />
+  <text x="585" y="877" font-size="30" font-weight="600" fill="#142033" text-anchor="middle">도구</text>
+  <text x="585" y="918" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">실행</text>
+  <rect x="40" y="994" width="640" height="254" rx="20" fill="#ffffff" stroke="#c5d7f4" stroke-width="2" stroke-dasharray="9 7" />
+  <text x="360" y="1040" font-size="30" font-weight="700" fill="#1857bd" text-anchor="middle">필요하면 하위 에이전트에 분담</text>
+  <rect x="66" y="1080" width="214" height="104" rx="16" fill="#eaf2ff" />
+  <text x="173" y="1123" font-size="28" font-weight="700" fill="#142033" text-anchor="middle">부모 에이전트</text>
+  <text x="173" y="1164" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">결과를 종합</text>
+  <rect x="440" y="1080" width="214" height="104" rx="16" fill="#eaf2ff" />
+  <text x="547" y="1123" font-size="28" font-weight="700" fill="#142033" text-anchor="middle">하위 에이전트</text>
+  <text x="547" y="1164" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">별도 문맥·권한</text>
+  <path d="M 282 1107 H 426" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <text x="354" y="1089" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">작업</text>
+  <path d="M 438 1168 H 294" fill="none" stroke="#1857bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <text x="360" y="1223" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">결과 요약</text>
+  <rect x="40" y="1286" width="306" height="180" rx="20" fill="#eaf2ff" />
+  <text x="66" y="1333" font-size="34" font-weight="700" fill="#1857bd" text-anchor="start">Plan</text>
+  <text x="66" y="1385" font-size="28" font-weight="400" fill="#142033" text-anchor="start">탐색·계획 중심</text>
+  <text x="66" y="1429" font-size="28" font-weight="400" fill="#142033" text-anchor="start">일반 파일 수정 제한</text>
+  <rect x="374" y="1286" width="306" height="180" rx="20" fill="#eaf2ff" />
+  <text x="400" y="1333" font-size="34" font-weight="700" fill="#1857bd" text-anchor="start">Build</text>
+  <text x="400" y="1385" font-size="28" font-weight="400" fill="#142033" text-anchor="start">코드 구현·수정</text>
+  <text x="400" y="1429" font-size="28" font-weight="400" fill="#142033" text-anchor="start">설정된 권한 적용</text>
+  <text x="360" y="1513" font-size="28" font-weight="400" fill="#142033" text-anchor="middle">화면과 서버는 서로 다른 역할을 합니다.</text>
+  <text x="360" y="1566" font-size="23" font-weight="400" fill="#52627b" text-anchor="middle">KM Insight · 개념 설명을 위해 새로 구성한 도표</text>
+</svg>

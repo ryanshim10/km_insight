@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1430" viewBox="0 0 720 1430" role="img" aria-labelledby="title desc">
+  <title id="title">Pi의 문맥 압축과 세션 분기</title>
+  <desc id="desc">문맥 압축에서는 저장된 세션 기록에서 오래된 대화를 요약하고 최근 대화를 유지해 모델에 보낼 문맥을 만든다. 원본 세션 기록은 별도로 남는다. 세션 분기는 이전 대화에서 다른 경로로 이어가는 기능이며, 작업 파일을 과거로 되돌리는 기능과는 구분된다.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#1857bd"/></marker></defs>
+  <rect width="720" height="1430" fill="#ffffff"/>
+  <g font-family="Arial, 'Noto Sans KR', sans-serif" fill="#142033">
+    <text x="40" y="59" font-size="34" font-weight="700">Pi의 문맥과 대화 경로</text>
+    <text x="40" y="104" font-size="28" fill="#52627a">요약과 분기를 따로 보기</text>
+
+    <rect x="32" y="150" width="656" height="690" rx="26" fill="#f8fbff" stroke="#b8ccec" stroke-width="2"/>
+    <text x="60" y="199" font-size="32" font-weight="700" fill="#1857bd">① 문맥 압축</text>
+    <g fill="none" stroke="#1857bd" stroke-width="4" marker-end="url(#arrow)">
+      <path d="M360 330 V358 H196 V389"/>
+      <path d="M360 330 V358 H524 V389"/>
+      <path d="M196 475 V539"/>
+      <path d="M524 475 V539"/>
+      <path d="M196 640 V670 H360 V709"/>
+      <path d="M524 640 V670 H360 V709"/>
+    </g>
+    <rect x="68" y="230" width="584" height="100" rx="20" fill="#142033"/>
+    <text x="360" y="272" text-anchor="middle" font-size="31" font-weight="700" fill="#ffffff">저장된 전체 세션 기록</text>
+    <text x="360" y="311" text-anchor="middle" font-size="28" fill="#ffffff">원본은 별도로 유지</text>
+
+    <rect x="68" y="390" width="256" height="85" rx="18" fill="#ffffff" stroke="#9aabc3" stroke-width="2"/>
+    <text x="196" y="443" text-anchor="middle" font-size="30">오래된 대화</text>
+    <rect x="396" y="390" width="256" height="85" rx="18" fill="#ffffff" stroke="#9aabc3" stroke-width="2"/>
+    <text x="524" y="443" text-anchor="middle" font-size="30">최근 대화</text>
+
+    <rect x="68" y="540" width="256" height="100" rx="18" fill="#eaf2ff" stroke="#1857bd" stroke-width="2"/>
+    <text x="196" y="581" text-anchor="middle" font-size="31" font-weight="700">압축 요약</text>
+    <text x="196" y="620" text-anchor="middle" font-size="28">이전 내용 요약</text>
+    <rect x="396" y="540" width="256" height="100" rx="18" fill="#eaf2ff" stroke="#1857bd" stroke-width="2"/>
+    <text x="524" y="581" text-anchor="middle" font-size="31" font-weight="700">최근 대화 유지</text>
+    <text x="524" y="620" text-anchor="middle" font-size="28">요약 없이 포함</text>
+
+    <rect x="100" y="710" width="520" height="90" rx="20" fill="#1857bd"/>
+    <text x="360" y="765" text-anchor="middle" font-size="32" font-weight="700" fill="#ffffff">모델에 보낼 문맥</text>
+
+    <rect x="32" y="880" width="656" height="340" rx="26" fill="#f8fbff" stroke="#b8ccec" stroke-width="2"/>
+    <text x="60" y="929" font-size="32" font-weight="700" fill="#1857bd">② 세션 분기</text>
+    <g fill="none" stroke="#1857bd" stroke-width="4" marker-end="url(#arrow)">
+      <path d="M360 1050 V1082 H196 V1119"/>
+      <path d="M360 1050 V1082 H524 V1119"/>
+    </g>
+    <rect x="212" y="970" width="296" height="80" rx="18" fill="#142033"/>
+    <text x="360" y="1020" text-anchor="middle" font-size="31" font-weight="700" fill="#ffffff">이전 대화 시점</text>
+    <rect x="68" y="1120" width="256" height="70" rx="18" fill="#ffffff" stroke="#1857bd" stroke-width="2"/>
+    <text x="196" y="1166" text-anchor="middle" font-size="31" font-weight="700">경로 A</text>
+    <rect x="396" y="1120" width="256" height="70" rx="18" fill="#eaf2ff" stroke="#1857bd" stroke-width="2"/>
+    <text x="524" y="1166" text-anchor="middle" font-size="31" font-weight="700">경로 B</text>
+
+    <text x="40" y="1271" font-size="28">분기는 대화 경로를 나누는 기능입니다.</text>
+    <text x="40" y="1313" font-size="28">작업 파일을 과거로 되돌리지는 않습니다.</text>
+    <line x1="40" y1="1360" x2="680" y2="1360" stroke="#dbe5f3" stroke-width="2"/>
+    <text x="40" y="1398" font-size="21" fill="#52627a">KM Insight · 개념 설명을 위해 새로 구성한 도표</text>
+  </g>
+</svg>
