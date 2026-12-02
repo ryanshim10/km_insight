@@ -1,8 +1,8 @@
 (function () {
   'use strict';
 
-  // Replace this with this site's GA4 web stream measurement ID before publishing.
-  const measurementId = 'G-REPLACE_WITH_MEASUREMENT_ID';
+  // KM insight GA4 web data stream.
+  const measurementId = 'G-N4W83HH4FJ';
   const location = window.location;
   if (!/^G-[A-Z0-9]+$/.test(measurementId) ||
       !/^https?:$/.test(location.protocol) ||
